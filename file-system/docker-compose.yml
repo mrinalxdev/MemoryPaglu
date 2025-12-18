@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  memory-demo:
+    build: .
+    volumes:
+      - ./data:/data
+    environment:
+      - FILE_PATH=/data/shared_memory.dat
+    command: ./memory_demo
